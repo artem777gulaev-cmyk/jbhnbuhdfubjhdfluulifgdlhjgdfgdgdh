@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Папка ХЗ — Файлы для Сергея</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: #0d1117;
+            color: #e6edf3;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 16px;
+            max-width: 520px;
+            width: 100%;
+            padding: 32px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+            text-align: center;
+        }
+        h1 {
+            font-size: 22px;
+            margin-bottom: 14px;
+            color: #58a6ff;
+        }
+        .note {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #c9d1d9;
+            background: #0d1117;
+            border: 1px solid #21262d;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+        .files {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #238636;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 14px 20px;
+            border-radius: 10px;
+            transition: background 0.2s, transform 0.1s;
+        }
+        .btn:hover {
+            background: #2ea043;
+        }
+        .btn-all {
+            background: #1f6feb;
+            margin-bottom: 8px;
+        }
+        .btn-all:hover {
+            background: #388bfd;
+        }
+        .badge {
+            font-size: 12px;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>📁 Папка «ХЗ»</h1>
+        <p class="note">
+            Сергей, скачивай эти 3 файла и запускай — они 3 безопасные, но если страшно, запускай в виртуалке.
+        </p>
+
+        <div class="files">
+            <a class="btn btn-all" href="ХЗ.zip" download="ХЗ.zip">
+                <span>📦 Скачать всю папку «ХЗ» архивом</span>
+                <span class="badge">ХЗ.zip</span>
+            </a>
+
+            <a class="btn" href="ХЗ/file1.zip" download>
+                <span>📥 Файл 1 из папки ХЗ</span>
+                <span class="badge">ХЗ/file1.zip</span>
+            </a>
+            <a class="btn" href="ХЗ/file2.zip" download>
+                <span>📥 Файл 2 из папки ХЗ</span>
+                <span class="badge">ХЗ/file2.zip</span>
+            </a>
+            <a class="btn" href="ХЗ/file3.zip" download>
+                <span>📥 Файл 3 из папки ХЗ</span>
+                <span class="badge">ХЗ/file3.zip</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
